@@ -3,20 +3,12 @@ import { FaGithub } from "react-icons/fa";
 
 const projects = [
   {
-    title: "Credit Risk Analyser",
-    image: "/projects/project-1.png",
-    github: "https://github.com/jenish-ad/Credit-score-risk-analysis.git",
+    title: "Flight Booking Engine",
+    image: "/projects/flight-booking-engine.png",
+    github: "https://github.com/jenish-ad/flight-booking-engine.git",
     description:
-      "A dashboard that turns complex financial indicators into a clear picture of a user's credit score, risk level and the factors driving them, so they can make more confident financial decisions.",
-    techStack: ["React", "Tailwind CSS", "JavaScript", "Django"],
-  },
-  {
-    title: "NEPSAY",
-    image: "/projects/project-2.png",
-    github: "https://github.com/jenish-ad/Nepsay.git",
-    description:
-      "A data system for the Nepal stock market that collects and cleans prices, dividends, rights shares and corporate actions into structured historical records, ready for screening and technical indicators.",
-    techStack: ["Python", "PostgreSQL", "Pandas", "Automation"],
+      "A full-stack flight booking platform: search routes and dates, compare live offers and fares, pick seats from real seat maps and pay with eSewa or Khalti, backed by Redis caching and role-based admin tools.",
+    techStack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "Redis"],
   },
   {
     title: "E-KYC",
@@ -27,12 +19,20 @@ const projects = [
     techStack: ["React", "Python", "Machine Learning", "OCR"],
   },
   {
-    title: "Movie Recommender",
-    image: "/projects/project-4.png",
-    github: "https://github.com/jenish-ad/Movie-recommendation-system.git",
+    title: "NEPSAY",
+    image: "/projects/project-2.png",
+    github: "https://github.com/jenish-ad/Nepsay.git",
     description:
-      "A machine learning recommender that compares movie features and similarity patterns to suggest films matched to each user's taste.",
-    techStack: ["C++", "Qt"],
+      "A data system for the Nepal stock market that collects and cleans prices, dividends, rights shares and corporate actions into structured historical records, ready for screening and technical indicators.",
+    techStack: ["Python", "PostgreSQL", "Pandas", "Automation"],
+  },
+  {
+    title: "Credit Risk Analyser",
+    image: "/projects/project-1.png",
+    github: "https://github.com/jenish-ad/Credit-score-risk-analysis.git",
+    description:
+      "A dashboard that turns complex financial indicators into a clear picture of a user's credit score, risk level and the factors driving them, so they can make more confident financial decisions.",
+    techStack: ["React", "Tailwind CSS", "JavaScript", "Django"],
   },
 ];
 
@@ -51,7 +51,7 @@ export default function Projects() {
         {projects.map((project, index) => (
           <article
             key={project.title}
-            className={`group flex flex-col rounded-2xl border border-[#1a1714]/10 bg-white/45 p-5 transition-colors duration-300 hover:border-[#ff4d00]/50 sm:p-6 lg:p-7 ${
+            className={`group flex flex-col rounded-md border border-[#1a1714]/10 bg-white/45 p-5 transition-colors duration-300 hover:border-[#ff4d00]/50 sm:p-6 lg:p-7 ${
               index % 2 === 1 ? "sm:translate-y-16 lg:translate-y-24" : ""
             }`}
           >
@@ -89,7 +89,7 @@ export default function Projects() {
               rel="noopener noreferrer"
               tabIndex={-1}
               aria-hidden="true"
-              className="relative mt-auto block aspect-16/10 overflow-hidden rounded-xl border border-[#1a1714]/10 bg-white/60"
+              className="relative mt-auto block aspect-16/10 overflow-hidden rounded-sm border border-[#1a1714]/10 bg-white/60"
             >
               <Image
                 src={project.image}

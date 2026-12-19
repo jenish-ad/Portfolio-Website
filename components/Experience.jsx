@@ -27,10 +27,10 @@ export default function Experience() {
         {experiences.map((exp) => (
           <li
             key={exp.company + exp.role}
-            className="espresso-card flex items-center justify-between gap-6 overflow-hidden rounded-2xl px-5 py-4 text-white sm:px-7 sm:py-5"
+            className="espresso-card flex items-center justify-between gap-6 overflow-hidden rounded-md px-5 py-4 text-white sm:px-7 sm:py-5"
           >
             <div className="relative">
-              <p className="mb-2 w-fit rounded-md bg-white/15 px-2.5 py-0.5 text-[11px] font-semibold text-white backdrop-blur-sm">
+              <p className="mb-2 w-fit rounded-sm bg-white/15 px-2.5 py-0.5 text-[11px] font-semibold text-white backdrop-blur-sm">
                 {exp.period}
               </p>
               <h3 className="text-[clamp(1.15rem,2.2vw,1.5rem)] font-bold leading-tight tracking-[-0.02em] text-white">
