@@ -58,7 +58,7 @@ export default function Navbar() {
           </div>
 
           <a
-            href="/Jenish_Adhikari_Resume.pdf"
+            href="/Jenish_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-lg px-2 py-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#1a1714] transition-colors hover:text-[#ff4d00] lg:px-3 lg:py-3 lg:text-[12px] lg:tracking-[0.32em]"

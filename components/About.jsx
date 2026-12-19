@@ -3,7 +3,7 @@ import Modal from "./Modal";
 
 const facts = [
   { label: "Role", value: "Full-Stack Developer" },
-  { label: "Core Stack", value: "React, Next.js, Django" },
+  { label: "Core Stack", value: "Typescript, Python" },
   { label: "Location", value: "Nepal" },
 ];
 
